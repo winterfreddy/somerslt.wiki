@@ -9,7 +9,7 @@
 * Users can try out a demo login to test-drive the site
 * Users can't interact with the blog (i.e. follow or like blogs) without signing in
 
-**3. Posts form for various post types (2 days)**
+**3. Posts form for various post types (CRUD feature, 2 days)**
 * Users can post texts with simple colored backgrounds
 * Users can post images or videos
 
