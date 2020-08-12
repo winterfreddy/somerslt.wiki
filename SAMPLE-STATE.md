@@ -7,21 +7,21 @@
                     body: "This is a video url",
                     authorId: 19,
                     likerIds: [21, 25],
-                    likes: 2,
+                    likeCount: 2,
             },
             2: {
                 id: 2,
                     body: "This is the beginning of the end",
                     authorId: 25,
                     likerIds: [],
-                    likes: 0,
+                    likeCount: 0,
             },
             3: {
                 id: 3,
                     body: "tumbleweed is just rolling by",
                     authorId: 21,
                     likerIds: [25],
-                    likes: 1,
+                    likeCount: 1,
             }
         },
         users: {
