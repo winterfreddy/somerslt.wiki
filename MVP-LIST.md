@@ -12,6 +12,7 @@
 **3. Posts form for various post types (CRUD feature, 2 days)**
 * Users can post texts with simple colored backgrounds
 * Users can post images or videos
+* (CRUD feature -> Create, Read, Update, or Delete posts only if they are logged in with the exception of read)
 
 **4. Feed (2 days)**
 * Users can view blogs they follow on their feed
@@ -23,6 +24,6 @@
 
 **6. Likes (2 days)**
 * A user can like other blogs
-* There is a like count for each blog
+* There is a 'like' count for each blog
 
 **7. Production README (1 day)**
