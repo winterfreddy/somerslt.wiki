@@ -2,7 +2,7 @@ Welcome to the tmblr-clone wiki!
 
 # [Name TBD] Design Documents
 
-[Live website](https://github.com/winterfreddy/tmblr-clone/wiki)
+[Live website placeholder](https://github.com/winterfreddy/tmblr-clone/wiki)
 
 * [MVP List](https://github.com/winterfreddy/tmblr-clone/wiki/MVP-LIST)
 * [Schema](https://github.com/winterfreddy/tmblr-clone/wiki/SCHEMA)
