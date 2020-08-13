@@ -1,23 +1,26 @@
 # Postgres Database Schema
 
-## `Users`
+## `users`
 Column Name     | Data Type | Details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
+`username`        | string    | not null, indexed, unique
 `email  `         | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
+* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `Blogs`
+## `blogs`
 Column Name     | Data Type | Details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`body`            | string    | not null
+`title`           | string    | not null
+`body`            | text      | not null
 `likes`           | integer   | not null
 `author_id`       | integer   | not null, indexed, foreign_key
 `created_at`      | datetime  | not null
@@ -25,8 +28,9 @@ Column Name     | Data Type | Details
 
 * `author_id` references `users`
 * index on `author_id`
+* 'likes' refers to likes count per blog
 
-## `Likes`
+## `likes`
 Column Name     | Data Type | Details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
@@ -39,16 +43,16 @@ Column Name     | Data Type | Details
 * `user_id` references `users`
 * index on `[:blog_id, :user_id], unique: true`
 
-## `Follows`
+## `follows`
 Column Name     | Data Type | Details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`user1_id`        | integer   | not null, indexed, foreign_key
-`user2_id`        | integer   | not null, indexed, foreign_key
+`follower_id`     | integer   | not null, indexed, foreign_key
+`followee_id`     | integer   | not null, indexed, foreign_key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
-* `user1_id` references `users`
-* `user2_id` references `users`
-* index on `[:user1_id, :user2_id], unique: true`
-// validates user1_id != user2_id
+* `follower_id` references `users`
+* `followee_id` references `users`
+* index on `[:follower_id, :followee_id], unique: true`
+// validates follower_id != followee_id
