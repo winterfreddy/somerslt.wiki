@@ -8,4 +8,4 @@ Welcome to the tmblr-clone wiki!
 * [Schema](https://github.com/winterfreddy/tmblr-clone/wiki/SCHEMA)
 * [Sample State](https://github.com/winterfreddy/tmblr-clone/wiki/SAMPLE-STATE)
 * [Frontend Routes](https://github.com/winterfreddy/tmblr-clone/wiki/FRONTEND-ROUTES)
-* Backend Routes
+* [Backend Routes](https://github.com/winterfreddy/tmblr-clone/wiki/BACKEND-ROUTES)
