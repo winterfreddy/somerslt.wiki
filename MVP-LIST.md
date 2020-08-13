@@ -12,18 +12,18 @@
 **3. Posts form for various post types (CRUD feature, 2 days)**
 * Users can post texts with simple colored backgrounds
 * Users can post images or videos
-* (CRUD feature -> Create, Read, Update, or Delete posts only if they are logged in with the exception of read)
+* (CRUD feature -> Create, Read, Update, or Delete posts only if a user is logged in. Logged out users can only read posts)
 
 **4. Feed (2 days)**
 * Users can view blogs they follow on their feed
 * A user can interact with each blog (i.e. follow that blog or like that blog)
 
 **5. Follows (2 days)**
-* A user can follow someone's blog
+* A user can follow and unfollow someone's blog "thread"
 * A user can see who they followed
 
 **6. Likes (2 days)**
-* A user can like other blogs
+* A user can like and unlike other blogs
 * There is a 'like' count for each blog
 
 **7. Production README (1 day)**
