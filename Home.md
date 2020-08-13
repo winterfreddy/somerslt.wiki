@@ -1,6 +1,6 @@
 Welcome to the tmblr-clone wiki!
 
-[Name TBD] Design Documents
+# [Name TBD] Design Documents
 
 [Live website](https://github.com/winterfreddy/tmblr-clone/wiki)
 
