@@ -2,10 +2,10 @@ Welcome to the tmblr-clone wiki!
 
 [Name TBD] Design Documents
 
-Live Link
+[Live website](https://github.com/winterfreddy/tmblr-clone/wiki)
 
-* MVP List
-* Schema
-* Sample State
+* [MVP List](https://github.com/winterfreddy/tmblr-clone/wiki/MVP-LIST)
+* [Schema](https://github.com/winterfreddy/tmblr-clone/wiki/SCHEMA)
+* [Sample State](https://github.com/winterfreddy/tmblr-clone/wiki/SAMPLE-STATE)
 * Frontend Routes
 * Backend Routes
