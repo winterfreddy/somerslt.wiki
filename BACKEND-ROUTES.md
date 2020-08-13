@@ -27,3 +27,7 @@
 ### `follows`
 * `POST /api/blogs/:blogId/follows` -> the user follows a blog "thread"
 * `DELETE /api/blogs/:blogId/follows` -> the user unfollows a blog "thread"
+
+Notes:
+* `likes` does not need a `GET` route since `/api/blogs/show.json.jbuilder` view will be rendered
+* `follows` does not need a `GET` route either since the show view will be rendered also
