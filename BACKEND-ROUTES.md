@@ -21,12 +21,12 @@
 * `DELETE /api/blogs/:id` -> should remove a blog
 
 ### `likes`
-* `POST /api/blogs/:blogId/likes` -> the user likes a blog
-* `DELETE /api/blogs/:blogId/likes` -> the user unlikes a blog
+* `POST /api/likes` -> the user likes a blog
+* `DELETE /api/likes/:id` -> the user unlikes a blog
 
 ### `follows`
-* `POST /api/blogs/:blogId/follows` -> the user follows a blog "thread"
-* `DELETE /api/blogs/:blogId/follows` -> the user unfollows a blog "thread"
+* `POST /api/follows` -> the user follows a blog "thread"
+* `DELETE /api/follows/:id` -> the user unfollows a blog "thread"
 
 Notes:
 * `likes` does not need a `GET` route since `/api/blogs/show.json.jbuilder` view will be rendered
