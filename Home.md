@@ -1,8 +1,8 @@
-Welcome to the tmblr-clone wiki!
+Welcome to the Somerslt wiki!
 
 # [Name TBD] Design Documents
 
-[Live website placeholder](https://github.com/winterfreddy/tmblr-clone/wiki)
+[Somerslt Live Link](https://heroku-somerslt.herokuapp.com/#/)
 
 * [MVP List](https://github.com/winterfreddy/tmblr-clone/wiki/MVP-LIST)
 * [Schema](https://github.com/winterfreddy/tmblr-clone/wiki/SCHEMA)
