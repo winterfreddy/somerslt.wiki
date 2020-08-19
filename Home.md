@@ -1,6 +1,6 @@
 Welcome to the Somerslt wiki!
 
-# [Name TBD] Design Documents
+# Somerslt Design Documents
 
 [Somerslt Live Link](https://heroku-somerslt.herokuapp.com/#/)
 
