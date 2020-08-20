@@ -1,6 +1,6 @@
 # MVP List!
 
-[Name yet TBD], a Tumblr-clone, is a social media application that allows users to be able to publicly share various forms of media, whether that's text, image, or video. Users can view, like, share, reblog, and follow other blogs!
+Somerslt, a Tumblr-clone, is a social media application that allows users to be able to publicly share various forms of media, whether that's text, image, or video. Users can view, like, share, reblog, and follow other blogs!
 
 **1. Hosting on Heroku (1 day)**
 
