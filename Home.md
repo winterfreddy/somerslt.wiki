@@ -2,7 +2,7 @@ Welcome to the Somerslt wiki!
 
 # Somerslt Design Documents
 
-[Somerslt Live Link](https://heroku-somerslt.herokuapp.com/#/)
+[Somerslt Live Link](https://somerslt.herokuapp.com/#/)
 
 * [MVP List](https://github.com/winterfreddy/tmblr-clone/wiki/MVP-LIST)
 * [Schema](https://github.com/winterfreddy/tmblr-clone/wiki/SCHEMA)
