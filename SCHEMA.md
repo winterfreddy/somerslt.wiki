@@ -27,6 +27,7 @@ Column Name     | Data Type | Details
 `updated_at`      | datetime  | not null
 
 * `author_id` references `users`
+* `media_type` references to type of media
 * index on `author_id`
 
 ## `likes`
