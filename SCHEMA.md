@@ -21,6 +21,7 @@ Column Name     | Data Type | Details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
 `body`            | text      | not null
+`media_type`      | string    | 
 `author_id`       | integer   | not null, indexed, foreign_key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
