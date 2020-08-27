@@ -11,7 +11,7 @@ Somerslt, a Tumblr-clone, is a social media application that allows users to be 
 
 **3. Posts form for various post types (CRUD feature, 2 days)**
 * Users can post texts with simple colored backgrounds
-* Users can post images or videos
+* Users can post images
 * (CRUD feature -> Create, Read, Update, or Delete posts only if a user is logged in.)
 
 **4. Feed (2 days)**
