@@ -9,6 +9,7 @@
                     authorId: 19,
                     likerIds: [21, 25],
                     likeCount: 2,
+                    media_type: "url"
             },
             2: {
                 id: 2,
@@ -17,6 +18,7 @@
                     authorId: 25,
                     likerIds: [],
                     likeCount: 0,
+                    media_type: "text"
             },
             3: {
                 id: 3,
@@ -25,6 +27,8 @@
                     authorId: 21,
                     likerIds: [25],
                     likeCount: 1,
+                    media_type: "photo",
+                    photo_url: "activeStorage/sample_image.jpg"
             }
         },
         users: {
@@ -32,32 +36,25 @@
                 id: 19,
                     username: "Freddy",
                     email: "chasing_pavements@19.com",
-                    authoredBlogIds: [1],
-                    likedBlogIds: [],
                     followIds: []       
             },
             21: {
                 id: 21,
                     username: "Bey",
                     email: "rolling_in_the_deep@21.com",
-                    authoredBlogIds: [3],
-                    likedBlogIds: [1],
                     followIds: [19, 25]
             },
             25: {
                 id: 25,
                     username: "Rejoice",
                     email: "hello@25.com",
-                    authoredBlogIds: [2],
-                    likedBlogIds: [1, 3],
                     followIds: [19] 
             }
         },
     },
     ui: {
-        modalOpen: true
-        loading: true / false
-        following: follow / unfollow
+        modalOpen: true,
+        following: follow / unfollow,
         like: like / unlike
     },
     errors: {
